@@ -1,14 +1,14 @@
 <!-- card:start -->
 ```
-              @ +5 055 all time / -1 430 · 422 commits
+              @ +23 110 all time / -11 585 · 478 commits
               ^
               |
-yoxiko@github *---> 3 625 lines of code ---> python
+yoxiko@github *---> 11 525 lines of code ---> python
                     |
-                    *-----> python 89% · lua 7% · batchfile 4%
+                    *-----> python 51% · rust 42% · lua 4%
               |
-              *-----> 3 repos · 2 followers · 0 stars
+              *-----> 4 repos · 2 followers · 0 stars
               |
-              `-----> 18 contributions · 2d streak · 2y uptime
+              `-----> 125 contributions · 2d streak · 2y uptime
 ```
 <!-- card:end -->
